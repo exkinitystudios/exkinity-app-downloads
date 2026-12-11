@@ -15,7 +15,7 @@ O **ExKinity App** é a rede social da comunidade ExKinity e o canal oficial da 
 
 ## Baixar para Android
 
-**[Baixar ExKinity App 3.0.4 Beta (.apk)](https://github.com/exkinitystudios/exkinity-app-downloads/releases/download/v3.0.4-beta/ExKinity-App-3.0.4-PDF-teste.apk)**
+**[Baixar ExKinity App 3.0.4 Beta (.apk)](https://github.com/exkinitystudios/exkinity-app-downloads/releases/download/v3.0.4-beta/Exkinity.App.3.0.4.apk)**
 
 1. Baixe o APK pelo link acima ou pela seção **Assets** da página desta versão.
 2. Abra o arquivo baixado no Android e siga as instruções de instalação. Se o Android solicitar permissão para instalar pelo navegador ou gerenciador de arquivos, siga a orientação exibida no aparelho.
@@ -26,6 +26,8 @@ O **ExKinity App** é a rede social da comunidade ExKinity e o canal oficial da 
 Esta versão é um pré-lançamento para Android. O foco dos testes é o download de documentos PDF na área de **Projetos**. Ao reportar um problema, informe o modelo do aparelho, a versão do Android, a versão do ExKinity App e os passos para reproduzir o erro. Se houver uma mensagem na tela, inclua o texto ou uma captura sem dados pessoais.
 
 ## Downloads e atualizações
+
+Os instaladores seguem o padrão `Exkinity App <versão>.apk`. Nos links de download do GitHub, os espaços do nome podem aparecer como pontos.
 
 O repositório reúne os instaladores Android e as notas de cada versão. Consulte a página de versões para acessar as publicações disponíveis.
 
